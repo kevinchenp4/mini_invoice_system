@@ -1,0 +1,7 @@
+[core]
+	repositoryformatversion = 1
+	filemode = true
+	bare = true
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/nunomaduro/termwind.git

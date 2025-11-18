@@ -1,0 +1,107 @@
+# ===========================
+# GLOBAL
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.pid
+*.seed
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ===========================
+# BACKEND (Laravel)
+# ===========================
+backend/vendor/
+backend/node_modules/
+backend/storage/*.key
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/framework/testing/*
+backend/storage/debugbar/*
+backend/bootstrap/cache/*.php
+
+backend/.env
+backend/.env.*
+backend/.env.backup
+
+backend/public/storage
+backend/public/hot
+backend/public/mix-manifest.json
+backend/public/build
+
+backend/npm-debug.log*
+backend/yarn-error.log*
+backend/pnpm-debug.log*
+backend/.phpunit.result.cache
+backend/coverage/
+
+backend/composer.lock
+backend/composer.phar
+
+# PHPStorm
+backend/.idea/
+backend/*.iml
+
+# VSCode
+backend/.vscode/*
+!backend/.vscode/settings.json
+!backend/.vscode/extensions.json
+
+# Docker local env
+backend/docker/*.env
+backend/devops/*.env
+
+# ===========================
+# FRONTEND (Vite + Node)
+# ===========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.vite-inspect/
+
+frontend/.env
+frontend/.env.*
+frontend/.env.local
+
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# IDE
+frontend/.idea/
+frontend/*.iml
+frontend/.vscode/*
+!frontend/.vscode/settings.json
+!frontend/.vscode/extensions.json
+
+# ===========================
+# ROOT LEVEL
+# ===========================
+docker-compose.override.yml
+docker-compose.local.yml
+docker/*.env
+
+# Ignore top-level node_modules if ever created
+/node_modules/
+
+# Ignore top-level vendor if ever created
+/vendor/
+
+# ===========================
+# GITHUB WORKFLOWS
+# ===========================
+# Keep workflows
+!/.github/workflows/*
+
+# ===========================
+# LOGS
+# ===========================
+*.log.*
+
